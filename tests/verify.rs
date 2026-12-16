@@ -11,7 +11,7 @@ fn should_test_version() {
     };
 
     assert_eq!(version.major, 4);
-    assert_eq!(version.minor, 0);
+    assert_eq!(version.minor, 1);
     let features = unsafe {
         core::ffi::CStr::from_ptr(version.features)
     };

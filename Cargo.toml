@@ -1,6 +1,6 @@
 [package]
 name = "mp3lame-sys"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2024"
 rust-version = "1.85"
 repository = "https://github.com/DoumanAsh/mp3lame-sys"
@@ -10,7 +10,7 @@ categories = ["encoding", "external-ffi-bindings", "multimedia::audio", "multime
 license = "LGPL-3.0"
 include = [
     "src/**",
-    "lame-4.0/**",
+    "lame/**",
     "Cargo.toml",
     "README.md",
     "LICENSE",

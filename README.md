@@ -6,7 +6,7 @@
 
 Bindings to [LAME](https://lame.sourceforge.io/)
 
-This is static only build with bundled version 4.0 (latest as of 2026/07)
+This is static only build with bundled version 4.1 (latest as of 2026/12)
 
 There is safe and convenient wrapper over it: https://github.com/DoumanAsh/mp3lame-encoder
 

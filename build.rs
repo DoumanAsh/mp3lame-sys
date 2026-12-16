@@ -2,7 +2,7 @@
 
 use std::env;
 
-const LAME_DIR: &str = "lame-4.0";
+const LAME_DIR: &str = "lame";
 
 fn build() {
     let lame_dir = std::path::Path::new(LAME_DIR);
